@@ -474,35 +474,3 @@ Reference:
 
 https://wiki.hiwonder.com/projects/JetAuto/en/jetauto-orin-nano/docs/1.quick_start_guide.html#_1-10-autonomous-navigation
 
----
-
-# 13. Current Status
-
-```text
-[✓] JetAuto workspace identified
-[✓] ROS Melodic environment confirmed
-[✓] jetauto_slam package identified
-[✓] jetauto_navigation package identified
-[✓] SLAM launch files identified
-[✓] Navigation launch files identified
-[✓] move_base package confirmed
-[✓] Desktop SLAM shortcut identified
-[✓] Desktop Navigation shortcut identified
-[✓] Desktop SLAM Automatic shortcut identified
-
-[ ] navigation.sh inspected
-[ ] slam.sh inspected
-[ ] slam_automatic.sh inspected
-[ ] navigation.launch inspected
-[ ] navigation_base.launch inspected
-[ ] move_base.launch inspected
-[ ] load_map.launch inspected
-[ ] AMCL configuration inspected
-[ ] Costmap configuration inspected
-[ ] TF tree verified
-[ ] Navigation nodes tested
-[ ] Navigation error reproduced
-[ ] Root cause identified
-[ ] Navigation repaired
-[ ] End-to-end navigation tested
-[ ] Git commit created
